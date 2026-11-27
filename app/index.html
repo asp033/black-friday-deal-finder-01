@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Beacon — Black Friday Deal Finder</title>
+<meta name="description" content="Real Black Friday and Cyber Monday 2026 deals, each checked on 27 Nov 2026 with its store, sale price, usual price, discount and an honest verdict.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <h1>Friday <span class="beacon">Beacon</span></h1>
+    <p>Real Black Friday &amp; Cyber Monday deals, checked today — not scraped, not guessed. <span id="deal-total">41</span> deals across tech, home, toys, beauty, fashion, pets and streaming, each with its store, both prices, and an honest verdict.</p>
+    <p class="checked-line">Prices checked <span id="checked-at"></span> · <span id="checked-note"></span></p>
+  </div>
+</header>
+
+<main>
+  <div class="controls" role="search">
+    <label>Search
+      <input id="search" type="search" placeholder="Try “AirPods”, “TV”, “Lego”…">
+    </label>
+    <label>Category
+      <select id="category">
+        <option value="all">All categories</option>
+      </select>
+    </label>
+    <label>Store
+      <select id="store">
+        <option value="all">All stores</option>
+      </select>
+    </label>
+    <label>Minimum discount
+      <select id="min-discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="discount">Biggest discount</option>
+        <option value="verdict">Best verdict first</option>
+        <option value="price">Lowest price</option>
+        <option value="saving">Biggest cash saving</option>
+      </select>
+    </label>
+    <button id="clear-filters" type="button">Clear filters</button>
+  </div>
+
+  <p class="meta-line" id="meta-line"><strong id="result-count"></strong> · Sorted by biggest discount. Click a deal for the full check, or open it at its store.</p>
+
+  <div class="grid" id="deal-grid"></div>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <p><strong>How this finder works.</strong> Every deal was found and checked by the maker on Black Friday, 27 Nov 2026, reading the price at the store or in a deals source that names the store. Each card shows when it was checked and where the price was read.</p>
+    <p><strong>Verdicts.</strong> “New low” means the lowest price seen this year. “Strong price” is a genuinely good cut. “Routine sale” is a modest cut — fine, not special. The discount is always worked out from the two prices shown.</p>
+    <p>Store links open the store's own search for the exact product named. Prices move during the sale — confirm the price at checkout. Friday Beacon is an independent guide and is not affiliated with any store named here.</p>
+  </div>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
